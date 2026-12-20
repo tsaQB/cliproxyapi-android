@@ -1,6 +1,6 @@
 {
-  "version": "v8.1.31",
-  "versionCode": 800103100,
-  "zipUrl": "https://github.com/tsaQB/cliproxyapi-android/releases/download/v8.1.31/cliproxyapi-magisk.zip",
-  "changelog": "https://github.com/tsaQB/cliproxyapi-android/releases/download/v8.1.31/release-notes.md"
+  "version": "v8.1.32",
+  "versionCode": 800103200,
+  "zipUrl": "https://github.com/tsaQB/cliproxyapi-android/releases/download/v8.1.32/cliproxyapi-magisk.zip",
+  "changelog": "https://github.com/tsaQB/cliproxyapi-android/releases/download/v8.1.32/release-notes.md"
 }
